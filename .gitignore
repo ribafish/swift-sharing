@@ -6,3 +6,8 @@ DerivedData/
 .swiftpm
 .netrc
 GoogleService-Info.plist
+
+# Develocity iOS test import
+.gradle/
+test-results/
+*.xcresult
